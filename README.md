@@ -43,9 +43,10 @@ uvicorn app.main:app --reload
 If `py` is unavailable, use `python` instead.
 
 ## Deploy to Vercel
-The repository includes Vercel's FastAPI entrypoint configuration and a root
-requirements file. A persistent PostgreSQL database is required because Vercel
-Functions do not provide durable local SQLite storage.
+The root `app.py` exposes the FastAPI application to Vercel, and the root
+`requirements.txt` lists its deployment dependencies. Keep it synchronized with
+`backend/requirements.txt`. A persistent PostgreSQL database is required
+because Vercel Functions do not provide durable local SQLite storage.
 
 1. Connect the project to a Neon PostgreSQL resource and ensure `DATABASE_URL`
    is configured for the production environment.
@@ -58,6 +59,8 @@ npx vercel deploy --prod
 The database URL and other credentials belong in Vercel Environment Variables,
 not in Git. For first-time deployments, configure the database before creating
 the production deployment.
+
+Live deployment: https://ecomind-ai-navy.vercel.app
 
 ## Run on macOS / Linux
 ```bash
