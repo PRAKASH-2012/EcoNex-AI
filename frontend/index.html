@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="EcoMind AI industrial energy and sustainability intelligence platform" />
+  <title>EcoMind AI | Industrial Sustainability Intelligence</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/assets/styles.css?v=4" />
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar">
+      <div class="brand"><div class="brand-mark">E</div><div><strong>EcoMind<span>AI</span></strong><small>INDUSTRIAL INTELLIGENCE</small></div></div>
+      <div class="side-label">WORKSPACE</div>
+      <button class="nav-item active" data-section="overview">◫ <span>Overview</span></button>
+      <button class="nav-item" data-section="energy">⌁ <span>Energy analytics</span></button>
+      <button class="nav-item" data-section="intelligence">✳ <span>AI intelligence</span></button>
+      <button class="nav-item" data-section="resources">♧ <span>Resources & carbon</span></button>
+      <button class="nav-item" data-section="factories">▦ <span>Factories & machines</span></button>
+      <button class="nav-item" data-section="reports">▤ <span>Reports & data</span></button>
+      <div class="sidebar-bottom"><div class="status-dot"></div><span>Prototype environment</span><div class="version">v1.0</div></div>
+    </aside>
+
+    <main class="main-content">
+      <header class="topbar">
+        <div><div class="eyebrow">INDUSTRIAL SUSTAINABILITY PLATFORM</div><h1 id="pageTitle">Overview</h1></div>
+        <div class="top-actions"><span class="live-indicator"><i></i> SYSTEM ONLINE</span><button class="icon-button" id="themeBtn" title="Toggle theme">◐</button><button class="icon-button" id="refreshBtn" title="Refresh data">↻</button><button class="danger-button" id="resetBtn" title="Clear all data">Clear all data</button><div class="avatar">EA</div></div>
+      </header>
+
+      <section class="page-section active" id="overview">
+        <div class="welcome-row"><div><h2>Good day, <span>Energy Analyst.</span></h2><p>Here is your industrial sustainability performance at a glance.</p></div><div class="date-chip" id="todayLabel"></div></div>
+        <div class="notice"><span>ⓘ</span><div><strong>Prototype data environment</strong><p>Metrics reflect uploaded readings. Sample CSV values are illustrative, not live factory telemetry.</p></div></div>
+        <div class="kpi-grid">
+          <article class="kpi-card"><div class="kpi-top"><span>Total energy consumption</span><span class="kpi-icon gold">⌁</span></div><div class="kpi-value" id="energyKpi">— <small>kWh</small></div><div class="kpi-foot">Across all imported readings</div></article>
+          <article class="kpi-card"><div class="kpi-top"><span>Estimated carbon footprint</span><span class="kpi-icon green">♧</span></div><div class="kpi-value" id="carbonKpi">— <small>kg CO₂e</small></div><div class="kpi-foot">Based on configured emission factors</div></article>
+          <article class="kpi-card"><div class="kpi-top"><span>Water consumption</span><span class="kpi-icon blue">◌</span></div><div class="kpi-value" id="waterKpi">— <small>L</small></div><div class="kpi-foot">Total recorded water use</div></article>
+          <article class="kpi-card"><div class="kpi-top"><span>Monitored assets</span><span class="kpi-icon purple">▦</span></div><div class="kpi-value" id="machineKpi">— <small>machines</small></div><div class="kpi-foot"><span id="factoryKpi">—</span> registered factories</div></article>
+          <article class="kpi-card"><div class="kpi-top"><span>Total production</span><span class="kpi-icon gold">◆</span></div><div class="kpi-value" id="productionKpi">— <small>units</small></div><div class="kpi-foot">Recorded production volume</div></article>
+          <article class="kpi-card"><div class="kpi-top"><span>Energy efficiency</span><span class="kpi-icon green">↗</span></div><div class="kpi-value" id="efficiencyKpi">— <small>units/kWh</small></div><div class="kpi-foot">Production per kWh</div></article>
+          <article class="kpi-card"><div class="kpi-top"><span>Predicted energy</span><span class="kpi-icon blue">✦</span></div><div class="kpi-value" id="predictedKpi">— <small>kWh</small></div><div class="kpi-foot">Next 7-day forecast</div></article>
+          <article class="kpi-card"><div class="kpi-top"><span>Sustainability score</span><span class="kpi-icon purple">◎</span></div><div class="kpi-value" id="scoreKpi">— <small>/100</small></div><div class="kpi-foot" id="scoreGrade">Awaiting data</div></article>
+        </div>
+        <div class="content-grid">
+          <article class="panel chart-panel"><div class="panel-heading"><div><h3>Energy consumption trend</h3><p>Daily total across imported machine readings</p></div><span class="panel-tag">HISTORICAL</span></div><div class="chart-wrap"><canvas id="energyChart"></canvas><div class="empty-chart" id="chartEmpty">Upload sample data to populate the chart.</div></div></article>
+          <article class="panel insight-panel"><div class="panel-heading"><div><h3>EcoMind insights</h3><p>Decision-support recommendations</p></div><span class="spark">✳</span></div><div id="insightList" class="insight-list"><p class="muted">Loading insights…</p></div></article>
+        </div>
+        <div class="content-grid lower-grid">
+          <article class="panel"><div class="panel-heading"><div><h3>Recent readings</h3><p>Latest industrial data points</p></div><button class="text-button" data-go="reports">View data →</button></div><div class="table-wrap"><table><thead><tr><th>Machine</th><th>Factory</th><th>Timestamp</th><th>Energy</th></tr></thead><tbody id="recentRows"><tr><td colspan="4" class="muted">No readings yet.</td></tr></tbody></table></div></article>
+          <article class="panel upload-panel"><div class="panel-heading"><div><h3>Import industrial data</h3><p>Upload a CSV file to start analysis</p></div><span class="upload-icon">↑</span></div><label class="drop-zone" for="csvFile"><span class="upload-symbol">＋</span><strong>Choose CSV file</strong><small>UTF-8 CSV · Use the provided sample template</small><input type="file" id="csvFile" accept=".csv" /></label><button class="primary-button full" id="uploadBtn" disabled>Upload & analyse</button><p class="upload-status" id="uploadStatus">Required: timestamp, factory_name, machine_name, energy_kwh</p></article>
+        </div>
+      </section>
+
+      <section class="page-section" id="energy"><div class="section-intro"><h2>Energy analytics</h2><p>Understand consumption patterns and explore future energy demand.</p></div><div class="content-grid"><article class="panel chart-panel"><div class="panel-heading"><div><h3>Historical consumption</h3><p>Daily energy use in kWh</p></div></div><div class="chart-wrap tall"><canvas id="energyChart2"></canvas></div></article><article class="panel"><div class="panel-heading"><div><h3>Forecast horizon</h3><p>Model-generated energy estimate</p></div><span class="panel-tag">AI / ML</span></div><div id="forecastMethod" class="model-label">Waiting for data</div><div id="forecastList" class="forecast-list"><p class="muted">Upload at least five readings.</p></div><button class="secondary-button full" id="forecastBtn">Run 7-day forecast</button></article></div></section>
+
+      <section class="page-section" id="intelligence"><div class="section-intro"><h2>AI intelligence centre</h2><p>Machine learning outputs and evidence-led operational recommendations.</p></div><div class="content-grid"><article class="panel"><div class="panel-heading"><div><h3>Anomaly detection</h3><p>Unusual energy consumption readings</p></div><span class="panel-tag">ISOLATION FOREST</span></div><div id="anomalySummary" class="model-label">Analysis not run</div><div id="anomalyList" class="stack-list"><p class="muted">Upload at least eight readings.</p></div><button class="secondary-button full" id="anomalyBtn">Detect anomalies</button></article><article class="panel"><div class="panel-heading"><div><h3>Optimization recommendations</h3><p>Suggested actions based on available data</p></div><span class="spark">✳</span></div><div id="recommendationList" class="stack-list"><p class="muted">Loading recommendations…</p></div><div id="optimizationList" class="stack-list"></div></article></div></section>
+
+      <section class="page-section" id="resources"><div class="section-intro"><h2>Resources & carbon</h2><p>Track water, fuel and estimated greenhouse gas emissions.</p></div><div class="kpi-grid compact"><article class="kpi-card"><div class="kpi-top"><span>Electricity-related emissions</span><span class="kpi-icon green">♧</span></div><div class="kpi-value" id="resourceCarbon">— <small>kg CO₂e</small></div></article><article class="kpi-card"><div class="kpi-top"><span>Fuel consumption</span><span class="kpi-icon gold">◉</span></div><div class="kpi-value" id="fuelKpi">— <small>L</small></div></article></div><div class="content-grid"><article class="panel chart-panel"><div class="panel-heading"><div><h3>Carbon forecast</h3><p>Projected emissions in kg CO₂e</p></div></div><div class="chart-wrap"><canvas id="carbonChart"></canvas></div></article><article class="panel chart-panel"><div class="panel-heading"><div><h3>Machine energy comparison</h3><p>Total consumption by equipment</p></div></div><div class="chart-wrap"><canvas id="machineChart"></canvas></div></article></div><article class="panel formula-panel"><h3>Emission estimation methodology</h3><p><strong>Electricity emissions</strong> = electricity consumption (kWh) × configured electricity emission factor (kg CO₂e/kWh).</p><p><strong>Fuel emissions</strong> = fuel quantity (litres) × configured fuel emission factor (kg CO₂e/litre).</p><p class="muted">Default factors are illustrative configuration values. Replace them with appropriate, documented factors for your region, energy source, reporting period and organizational boundary before formal reporting.</p></article></section>
+
+      <section class="page-section" id="factories"><div class="section-intro"><h2>Factories & machines</h2><p>View the facilities and equipment created from your uploaded data.</p></div><div class="content-grid"><article class="panel"><div class="panel-heading"><div><h3>Registered factories</h3><p>Factory directory</p></div></div><div id="factoryList" class="stack-list"><p class="muted">No factories registered.</p></div></article><article class="panel"><div class="panel-heading"><div><h3>Registered machines</h3><p>Equipment directory</p></div></div><div id="machineList" class="stack-list"><p class="muted">No machines registered.</p></div></article></div></section>
+
+      <section class="page-section" id="reports"><div class="section-intro"><h2>Reports & data</h2><p>Review recent records and export or clear the source dataset.</p></div><article class="panel"><div class="panel-heading"><div><h3>Recent industrial readings</h3><p>Latest 100 records</p></div><div class="panel-actions"><button class="secondary-button" id="exportBtn">Export CSV</button><button class="danger-button solid" id="reportsResetBtn">Clear all data</button></div></div><div class="table-wrap"><table><thead><tr><th>Machine</th><th>Factory</th><th>Date & time</th><th>Energy (kWh)</th><th>Water (L)</th><th>Production</th></tr></thead><tbody id="allRows"><tr><td colspan="6" class="muted">No records found.</td></tr></tbody></table></div></article></section>
+      <footer>ECOMIND AI <span>•</span> Industrial intelligence for a more sustainable future</footer>
+    </main>
+  </div>
+  <div class="confirm-backdrop" id="resetModal" role="dialog" aria-modal="true" aria-labelledby="resetTitle" hidden>
+    <div class="confirm-dialog">
+      <span class="confirm-icon">!</span>
+      <h3 id="resetTitle">Clear all EcoMind data?</h3>
+      <p>This permanently removes every uploaded record, factory, machine, and alert. This action cannot be undone.</p>
+      <div class="confirm-actions">
+        <button class="secondary-button" id="cancelResetBtn">Cancel</button>
+        <button class="danger-button solid" id="confirmResetBtn">Clear all data</button>
+      </div>
+    </div>
+  </div>
+  <div class="toast" id="toast"></div>
+  <script src="/assets/app.js?v=4"></script>
+</body>
+</html>

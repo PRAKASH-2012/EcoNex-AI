@@ -1,0 +1,43 @@
+timestamp,factory_name,machine_name,energy_kwh,water_liters,fuel_liters,production_units,temperature_c,operating_hours,shift
+2026-11-01T08:00:00,Demo Manufacturing Plant,Assembly Line A,105.35,301.0,21.45,432.0,34.9,8.1,Morning
+2026-11-01T10:00:00,Demo Manufacturing Plant,Cooling System B,74.58,196.52,8.38,449.0,34.7,6.8,Afternoon
+2026-11-01T12:00:00,Demo Manufacturing Plant,Boiler C,88.03,227.62,19.85,550.0,31.6,9.0,Night
+2026-11-02T08:00:00,Demo Manufacturing Plant,Assembly Line A,100.44,301.89,20.25,407.0,34.4,7.7,Morning
+2026-11-02T10:00:00,Demo Manufacturing Plant,Cooling System B,81.73,211.5,15.56,539.0,33.7,6.9,Afternoon
+2026-11-02T12:00:00,Demo Manufacturing Plant,Boiler C,83.76,320.97,14.64,559.0,29.3,8.4,Night
+2026-11-03T08:00:00,Demo Manufacturing Plant,Assembly Line A,114.6,318.0,8.25,447.0,28.5,8.3,Morning
+2026-11-03T10:00:00,Demo Manufacturing Plant,Cooling System B,74.26,323.93,13.25,519.0,35.8,6.7,Afternoon
+2026-11-03T12:00:00,Demo Manufacturing Plant,Boiler C,93.49,323.61,15.38,445.0,30.4,8.4,Night
+2026-11-04T08:00:00,Demo Manufacturing Plant,Assembly Line A,106.23,270.58,15.78,480.0,29.2,8.0,Morning
+2026-11-04T10:00:00,Demo Manufacturing Plant,Cooling System B,84.81,227.83,12.65,544.0,33.2,6.8,Afternoon
+2026-11-04T12:00:00,Demo Manufacturing Plant,Boiler C,86.3,292.99,12.87,464.0,30.5,7.9,Night
+2026-11-05T08:00:00,Demo Manufacturing Plant,Assembly Line A,115.59,226.47,9.05,558.0,36.2,6.1,Morning
+2026-11-05T10:00:00,Demo Manufacturing Plant,Cooling System B,79.96,282.9,13.64,512.0,36.6,7.8,Afternoon
+2026-11-05T12:00:00,Demo Manufacturing Plant,Boiler C,93.19,209.35,11.52,407.0,29.0,6.6,Night
+2026-11-06T08:00:00,Demo Manufacturing Plant,Assembly Line A,117.31,260.55,19.27,546.0,35.3,6.1,Morning
+2026-11-06T10:00:00,Demo Manufacturing Plant,Cooling System B,85.65,193.92,18.79,531.0,33.9,7.2,Afternoon
+2026-11-06T12:00:00,Demo Manufacturing Plant,Boiler C,88.04,192.77,16.91,424.0,32.8,6.8,Night
+2026-11-07T08:00:00,Demo Manufacturing Plant,Assembly Line A,105.5,224.29,18.15,468.0,31.5,7.5,Morning
+2026-11-07T10:00:00,Demo Manufacturing Plant,Cooling System B,78.75,257.35,14.23,554.0,34.8,6.7,Afternoon
+2026-11-07T12:00:00,Demo Manufacturing Plant,Boiler C,90.98,208.32,13.1,385.0,34.7,7.7,Night
+2026-11-08T08:00:00,Demo Manufacturing Plant,Assembly Line A,107.95,314.02,12.6,484.0,36.4,7.7,Morning
+2026-11-08T10:00:00,Demo Manufacturing Plant,Cooling System B,78.0,235.19,21.97,516.0,30.7,7.1,Afternoon
+2026-11-08T12:00:00,Demo Manufacturing Plant,Boiler C,93.65,257.8,15.33,415.0,33.2,8.1,Night
+2026-11-09T08:00:00,Demo Manufacturing Plant,Assembly Line A,111.2,247.41,14.24,471.0,32.8,7.4,Morning
+2026-11-09T10:00:00,Demo Manufacturing Plant,Cooling System B,66.16,219.51,21.83,529.0,32.2,8.3,Afternoon
+2026-11-09T12:00:00,Demo Manufacturing Plant,Boiler C,85.34,220.08,15.25,506.0,28.2,7.4,Night
+2026-11-10T08:00:00,Demo Manufacturing Plant,Assembly Line A,110.99,271.84,21.9,398.0,36.2,8.5,Morning
+2026-11-10T10:00:00,Demo Manufacturing Plant,Cooling System B,63.91,260.49,18.63,420.0,33.8,8.6,Afternoon
+2026-11-10T12:00:00,Demo Manufacturing Plant,Boiler C,92.19,244.22,8.82,477.0,29.7,7.6,Night
+2026-11-11T08:00:00,Demo Manufacturing Plant,Assembly Line A,188,232.1,15.61,528.0,36.8,7.2,Morning
+2026-11-11T10:00:00,Demo Manufacturing Plant,Cooling System B,61.2,292.52,12.75,516.0,35.5,6.1,Afternoon
+2026-11-11T12:00:00,Demo Manufacturing Plant,Boiler C,88.78,222.72,12.5,440.0,32.8,6.7,Night
+2026-11-12T08:00:00,Demo Manufacturing Plant,Assembly Line A,99.95,222.5,9.74,425.0,34.1,6.9,Morning
+2026-11-12T10:00:00,Demo Manufacturing Plant,Cooling System B,62.25,234.84,10.99,557.0,35.1,6.5,Afternoon
+2026-11-12T12:00:00,Demo Manufacturing Plant,Boiler C,79.74,245.38,15.39,450.0,32.7,8.3,Night
+2026-11-13T08:00:00,Demo Manufacturing Plant,Assembly Line A,93.09,263.88,10.3,476.0,30.9,8.4,Morning
+2026-11-13T10:00:00,Demo Manufacturing Plant,Cooling System B,71.72,323.5,13.7,491.0,29.5,8.1,Afternoon
+2026-11-13T12:00:00,Demo Manufacturing Plant,Boiler C,86.08,244.05,12.5,516.0,34.8,8.4,Night
+2026-11-14T08:00:00,Demo Manufacturing Plant,Assembly Line A,94.64,216.39,11.51,414.0,28.1,6.4,Morning
+2026-11-14T10:00:00,Demo Manufacturing Plant,Cooling System B,64.9,244.58,20.46,448.0,29.5,8.8,Afternoon
+2026-11-14T12:00:00,Demo Manufacturing Plant,Boiler C,74.18,230.97,18.69,438.0,36.7,8.2,Night
