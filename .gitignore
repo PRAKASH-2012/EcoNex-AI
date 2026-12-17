@@ -1,9 +1,12 @@
 # Python environments and generated files
 __pycache__/
+**/__pycache__/
 *.py[cod]
 .pytest_cache/
+**/.pytest_cache/
 .venv/
 .venv*/
+/backend/.venv*/
 
 # Local configuration and secrets
 .env
@@ -17,5 +20,9 @@ __pycache__/
 
 # Editor and operating-system files
 .vscode/
+.vercel/
 .DS_Store
 Thumbs.db
+.vercel
+.env*
+!.env.example

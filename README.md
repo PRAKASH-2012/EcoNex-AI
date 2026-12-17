@@ -42,6 +42,23 @@ uvicorn app.main:app --reload
 
 If `py` is unavailable, use `python` instead.
 
+## Deploy to Vercel
+The repository includes Vercel's FastAPI entrypoint configuration and a root
+requirements file. A persistent PostgreSQL database is required because Vercel
+Functions do not provide durable local SQLite storage.
+
+1. Connect the project to a Neon PostgreSQL resource and ensure `DATABASE_URL`
+   is configured for the production environment.
+2. Deploy from the project root:
+
+```powershell
+npx vercel deploy --prod
+```
+
+The database URL and other credentials belong in Vercel Environment Variables,
+not in Git. For first-time deployments, configure the database before creating
+the production deployment.
+
 ## Run on macOS / Linux
 ```bash
 cd backend
